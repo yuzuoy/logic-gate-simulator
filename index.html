@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Logic Gate Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Logic Gate Simulator</h1>
+
+<div class="container">
+    <label>Input A:</label>
+    <input type="checkbox" id="inputA">
+
+    <label>Input B:</label>
+    <input type="checkbox" id="inputB">
+
+    <br><br>
+
+    <label>Select Gate:</label>
+    <select id="gate">
+        <option value="AND">AND</option>
+        <option value="OR">OR</option>
+        <option value="NOT">NOT (A)</option>
+        <option value="NAND">NAND</option>
+        <option value="NOR">NOR</option>
+        <option value="XOR">XOR</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="calculate()">Simulate</button>
+
+    <h2>Output: <span id="output">0</span></h2>
+    <p id="explanation"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
